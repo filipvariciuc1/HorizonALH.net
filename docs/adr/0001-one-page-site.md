@@ -6,3 +6,5 @@ The site stays a single home page plus the small contact and legal pages. Filip 
 
 - A page per care service (mocked on 11/25/2026, looked fine): rejected for now, can be added later without undoing anything.
 - A page per nearby town: rejected. Thin pages that say the same thing with a town name swapped are what Google's spam rules call doorway pages.
+
+Replaced in part on 12/21/2026 by ADR 0005: four care pages now exist. The rule against a page per town stands.
