@@ -94,7 +94,7 @@ form label{font-family:var(--display);font-weight:600;font-size:.88rem;display:g
 form label.full{grid-column:1/-1}
 form input,form textarea{
   font-family:var(--serif);font-size:1rem;color:var(--ink);
-  background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  background:var(--paper);border:1px solid #7F8A7A;border-radius:12px;
   padding:.7em .9em;width:100%;
 }
 form input:focus,form textarea:focus{outline:2px solid var(--pine);border-color:var(--pine)}
